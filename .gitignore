@@ -1,0 +1,19 @@
+# 运行产物：录入的照片、特征库、输出图
+faces/
+model/
+output/
+
+# 预训练模型（体积大，用 `python face_app.py download` 获取）
+models/*.onnx
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
