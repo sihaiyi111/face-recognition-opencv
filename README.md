@@ -2,7 +2,7 @@
 
 用 YuNet 检测人脸、SFace 提取特征，支持照片录入、图片识别和摄像头识别。另有 Haar + LBP 后端，可以不下载模型运行。
 
-![识别示例](demo_result.jpg)
+![成果展示](showcase.jpg)
 
 ## 运行
 
